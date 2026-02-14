@@ -1,0 +1,134 @@
+:root {
+  --primary-pink: #FFC0CB;
+  --soft-pink: #FFB6C1;
+  --deep-pink: #FF69B4;
+  --bg-gradient-start: #ffe6ea;
+  --bg-gradient-end: #ffd1dc;
+  --text-color: #5d4037;
+  --button-hover: #ffcfd8;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 3rem;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(255, 182, 193, 0.4);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  margin-bottom: 2rem;
+  color: #8d6e63;
+  letter-spacing: 0.1em;
+}
+
+.timer-display {
+  font-size: 5rem;
+  font-weight: 300;
+  color: #d81b60;
+  margin: 1rem 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
+
+.controls {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.btn {
+  border: none;
+  background: white;
+  color: #d81b60;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(216, 27, 96, 0.15);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn:hover {
+  background: var(--button-hover);
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(216, 27, 96, 0.25);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-large {
+  width: 80px;
+  height: 80px;
+  font-size: 1.5rem;
+  background: linear-gradient(135deg, #ff80ab 0%, #ff4081 100%);
+  color: white;
+}
+
+.btn-large:hover {
+  background: linear-gradient(135deg, #ff9bbd 0%, #ff5c93 100%);
+}
+
+.preset-buttons {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.preset-btn {
+  background: transparent;
+  border: 1px solid #ff80ab;
+  color: #ff4081;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.preset-btn:hover {
+  background: #fff0f5;
+  transform: translateY(-2px);
+}
+
+.progress-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 320px;
+  height: 320px;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.3;
+}
